@@ -1,0 +1,6 @@
+CREATE TABLE `Filme` (
+	`id`	INTEGER NOT NULL PRIMARY KEY AUTOINCREMENT,
+	`id_cliente`	INTEGER,
+	`nome`	TEXT NOT NULL,
+	`preco`	REAL NOT NULL
+);
